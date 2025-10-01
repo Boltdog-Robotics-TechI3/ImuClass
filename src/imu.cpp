@@ -75,7 +75,4 @@ class Imu {
         return yaws;
     }
 
-}
-
-
-
+};
